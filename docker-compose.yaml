@@ -23,9 +23,7 @@ services:
 
   # Backend Service
   backend:
-    build:
-      context: ./backend
-      dockerfile: Dockerfile
+    image: tav07/dream-vacation-backend:latest
     container_name: dream-vacation-backend
     restart: unless-stopped
     ports:
@@ -49,9 +47,7 @@ services:
 
   # Frontend Service
   frontend:
-    build:
-      context: ./frontend
-      dockerfile: Dockerfile
+    image: tav07/dream-vacation-frontend:latest
     container_name: dream-vacation-frontend
     restart: unless-stopped
     ports:
