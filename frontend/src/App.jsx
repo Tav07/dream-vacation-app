@@ -123,6 +123,7 @@ function App() {
                         <th scope="col">Capital</th>
                         <th scope="col">Population</th>
                         <th scope="col">Region</th>
+                        <th scope="col">Languages</th>
                         <th scope="col" className="text-end">Actions</th>
                       </tr>
                       </thead>
@@ -134,6 +135,9 @@ function App() {
                           <td>{formatPopulation(dest.population)}</td>
                           <td>
                             <span className="badge rounded-pill text-bg-info">{dest.region || 'N/A'}</span>
+                          </td>
+                          <td>
+                            <span className="badge rounded-pill text-bg-success">{dest.languages || 'N/A'}</span>
                           </td>
                           <td className="text-end">
                             <button className="btn btn-outline-danger btn-sm" onClick={() => handleDelete(dest.id)}>
