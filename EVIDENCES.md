@@ -55,7 +55,9 @@ curl http://localhost:3001/api/destinations
 ```
 
 ## Screenshots
-Adjuntar capturas de:
-1. Docker Desktop mostrando los 3 contenedores corriendo
-2. Navegador mostrando http://localhost:3000 con el campo "Languages"
-3. Terminal con docker-compose up ejecutándose exitosamente
+
+### 1. Docker Desktop - Contenedores corriendo
+![Docker Containers](Evidencia%20docker.png)
+
+### 2. Frontend - Campo Languages visible
+![Frontend with Languages](Evidencia%20frontend.png)
